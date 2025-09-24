@@ -1,0 +1,14 @@
+Linux Commands for today's class
+
+pwd
+
+ls
+
+clear
+
+touch
+
+rm
+
+
+
